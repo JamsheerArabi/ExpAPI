@@ -1,0 +1,48 @@
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\appsettings.Development.json
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\appsettings.json
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\ExpenseTracker.Api.exe
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\ExpenseTracker.Api.deps.json
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\ExpenseTracker.Api.runtimeconfig.json
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\ExpenseTracker.Api.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\ExpenseTracker.Api.pdb
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\System.Text.Json.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.csproj.AssemblyReference.cache
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.AssemblyInfoInputs.cache
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.AssemblyInfo.cs
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.csproj.CoreCompileInputs.cache
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\staticwebassets.development.json
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.ExpenseTracker.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.ExpenseTracker.Api.props
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ExpenseTracker.Api.props
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ExpenseTracker.Api.props
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\staticwebassets.pack.json
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\scopedcss\bundle\ExpenseTracker.Api.styles.css
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseT.EDBB986E.Up2Date
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\refint\ExpenseTracker.Api.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.pdb
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ExpenseTracker.Api.genruntimeconfig.cache
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\obj\Debug\net8.0\ref\ExpenseTracker.Api.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\JAMSHEER\Sample Projects\Leran cursor\Cursor Learning\backend\ExpenseTracker.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ajamsheer\AppData\Local\Temp\et_build_check\appsettings.Development.json
+C:\Users\ajamsheer\AppData\Local\Temp\et_build_check\appsettings.json
+C:\Users\ajamsheer\AppData\Local\Temp\et_build_check\ExpenseTracker.Api.exe
+C:\Users\ajamsheer\AppData\Local\Temp\et_build_check\ExpenseTracker.Api.deps.json
+C:\Users\ajamsheer\AppData\Local\Temp\et_build_check\ExpenseTracker.Api.runtimeconfig.json
+C:\Users\ajamsheer\AppData\Local\Temp\et_build_check\ExpenseTracker.Api.dll
+C:\Users\ajamsheer\AppData\Local\Temp\et_build_check\ExpenseTracker.Api.pdb
