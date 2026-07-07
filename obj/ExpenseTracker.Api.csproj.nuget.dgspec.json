@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\JAMSHEER\\Sample Projects\\Leran cursor\\Cursor Learning\\backend\\ExpenseTracker.Api\\ExpenseTracker.Api.csproj": {}
+    "D:\\JAMSHEER\\myGitHub\\ExpAPI\\ExpenseTracker.Api.csproj": {}
   },
   "projects": {
-    "D:\\JAMSHEER\\Sample Projects\\Leran cursor\\Cursor Learning\\backend\\ExpenseTracker.Api\\ExpenseTracker.Api.csproj": {
+    "D:\\JAMSHEER\\myGitHub\\ExpAPI\\ExpenseTracker.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\JAMSHEER\\Sample Projects\\Leran cursor\\Cursor Learning\\backend\\ExpenseTracker.Api\\ExpenseTracker.Api.csproj",
+        "projectUniqueName": "D:\\JAMSHEER\\myGitHub\\ExpAPI\\ExpenseTracker.Api.csproj",
         "projectName": "ExpenseTracker.Api",
-        "projectPath": "D:\\JAMSHEER\\Sample Projects\\Leran cursor\\Cursor Learning\\backend\\ExpenseTracker.Api\\ExpenseTracker.Api.csproj",
+        "projectPath": "D:\\JAMSHEER\\myGitHub\\ExpAPI\\ExpenseTracker.Api.csproj",
         "packagesPath": "C:\\Users\\ajamsheer\\.nuget\\packages\\",
-        "outputPath": "D:\\JAMSHEER\\Sample Projects\\Leran cursor\\Cursor Learning\\backend\\ExpenseTracker.Api\\obj\\",
+        "outputPath": "D:\\JAMSHEER\\myGitHub\\ExpAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ajamsheer\\AppData\\Roaming\\NuGet\\NuGet.Config",
